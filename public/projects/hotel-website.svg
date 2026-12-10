@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Hotel website illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d9488"/>
+      <stop offset="1" stop-color="#0b2a4a"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd8cf"/>
+      <stop offset="1" stop-color="#e6f6f4"/>
+    </linearGradient>
+    <path id="star" d="M0 -8 L2.4 -2.5 L8 -2.5 L3.5 1 L5 7 L0 3.6 L-5 7 L-3.5 1 L-8 -2.5 L-2.4 -2.5Z"/>
+  </defs>
+  <rect width="600" height="240" fill="url(#bg)"/>
+  <circle cx="60" cy="40" r="100" fill="#fff" opacity=".06"/>
+  <circle cx="560" cy="220" r="100" fill="#fff" opacity=".06"/>
+
+  <!-- bed (left) -->
+  <g transform="translate(92,124)">
+    <circle r="50" fill="#fff" opacity=".12"/>
+    <rect x="-34" y="-20" width="8" height="40" rx="3" fill="#fff"/>
+    <rect x="-34" y="4" width="68" height="14" rx="4" fill="#fff"/>
+    <rect x="-26" y="-6" width="28" height="12" rx="5" fill="#2bb5a6"/>
+    <rect x="2" y="-2" width="32" height="8" rx="3" fill="#e6f6f4"/>
+    <rect x="30" y="4" width="6" height="22" rx="3" fill="#fff"/>
+  </g>
+
+  <!-- browser window -->
+  <rect x="170" y="24" width="260" height="194" rx="12" fill="#fff"/>
+  <rect x="170" y="24" width="260" height="22" rx="12" fill="#e6f6f4"/>
+  <rect x="170" y="36" width="260" height="10" fill="#e6f6f4"/>
+  <circle cx="186" cy="35" r="3.5" fill="#ef4444"/><circle cx="198" cy="35" r="3.5" fill="#f59e0b"/><circle cx="210" cy="35" r="3.5" fill="#2bb5a6"/>
+  <rect x="226" y="30" width="160" height="10" rx="5" fill="#fff"/>
+
+  <!-- hotel hero -->
+  <rect x="182" y="56" width="236" height="76" rx="8" fill="url(#sky)"/>
+  <g transform="translate(300,132)">
+    <rect x="-36" y="-62" width="72" height="62" rx="3" fill="#0b2a4a"/>
+    <rect x="-52" y="-34" width="18" height="34" fill="#0d9488"/>
+    <rect x="34" y="-34" width="18" height="34" fill="#0d9488"/>
+    <g fill="#bfeae4">
+      <rect x="-28" y="-54" width="10" height="9"/><rect x="-10" y="-54" width="10" height="9"/><rect x="8" y="-54" width="10" height="9"/><rect x="24" y="-54" width="6" height="9"/>
+      <rect x="-28" y="-38" width="10" height="9"/><rect x="-10" y="-38" width="10" height="9"/><rect x="8" y="-38" width="10" height="9"/><rect x="24" y="-38" width="6" height="9"/>
+      <rect x="-28" y="-22" width="10" height="9"/><rect x="8" y="-22" width="10" height="9"/><rect x="24" y="-22" width="6" height="9"/>
+    </g>
+    <rect x="-10" y="-20" width="20" height="20" rx="2" fill="#fff"/>
+  </g>
+  <g fill="#f59e0b">
+    <use href="#star" x="196" y="72"/><use href="#star" x="214" y="72"/><use href="#star" x="232" y="72"/><use href="#star" x="250" y="72"/><use href="#star" x="268" y="72"/>
+  </g>
+
+  <!-- booking widget -->
+  <rect x="182" y="142" width="72" height="26" rx="6" fill="#f1f8f8"/>
+  <rect x="264" y="142" width="72" height="26" rx="6" fill="#f1f8f8"/>
+  <rect x="346" y="142" width="72" height="26" rx="6" fill="#f1f8f8"/>
+  <g fill="#cbd5e1"><rect x="190" y="149" width="30" height="4" rx="2"/><rect x="272" y="149" width="30" height="4" rx="2"/><rect x="354" y="149" width="30" height="4" rx="2"/></g>
+  <g fill="#0d9488"><rect x="190" y="157" width="46" height="5" rx="2.5"/><rect x="272" y="157" width="46" height="5" rx="2.5"/><rect x="354" y="157" width="34" height="5" rx="2.5"/></g>
+  <rect x="182" y="180" width="236" height="26" rx="13" fill="#0d9488"/>
+  <rect x="270" y="190" width="60" height="6" rx="3" fill="#fff"/>
+
+  <!-- key + location (right) -->
+  <g transform="translate(500,110)">
+    <circle r="50" fill="#fff" opacity=".12"/>
+    <circle cx="-14" cy="-4" r="14" fill="none" stroke="#fff" stroke-width="7"/>
+    <rect x="-2" y="-8" width="40" height="8" rx="3" fill="#fff"/>
+    <rect x="22" y="0" width="7" height="14" rx="2" fill="#fff"/>
+    <rect x="34" y="0" width="7" height="10" rx="2" fill="#fff"/>
+  </g>
+  <g transform="translate(520,186)">
+    <path d="M0 22 C-18 2 -17 -18 0 -18 C17 -18 18 2 0 22Z" fill="#fff"/>
+    <circle cy="-5" r="6" fill="#0d9488"/>
+  </g>
+</svg>

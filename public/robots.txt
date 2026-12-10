@@ -1,0 +1,6 @@
+# Allow all search engines to crawl the portfolio
+User-agent: *
+Allow: /
+
+# After you publish the site, add your sitemap line here, for example:
+# Sitemap: https://YOUR-DOMAIN/sitemap.xml

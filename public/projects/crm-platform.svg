@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="CRM platform illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d9488"/>
+      <stop offset="1" stop-color="#0b2a4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="240" fill="url(#bg)"/>
+  <circle cx="540" cy="30" r="100" fill="#fff" opacity=".06"/>
+  <circle cx="40" cy="210" r="100" fill="#fff" opacity=".06"/>
+
+  <!-- funnel (left): leads flowing in -->
+  <g transform="translate(92,120)">
+    <circle r="52" fill="#fff" opacity=".12"/>
+    <path d="M-34 -26 L34 -26 L8 4 L8 28 L-8 20 L-8 4Z" fill="#fff"/>
+    <circle cx="-18" cy="-44" r="4" fill="#bfeae4"/><circle cx="0" cy="-48" r="4" fill="#bfeae4"/><circle cx="18" cy="-44" r="4" fill="#bfeae4"/>
+  </g>
+
+  <!-- browser window with lead table -->
+  <rect x="170" y="24" width="260" height="194" rx="12" fill="#fff"/>
+  <rect x="170" y="24" width="260" height="22" rx="12" fill="#e6f6f4"/>
+  <rect x="170" y="36" width="260" height="10" fill="#e6f6f4"/>
+  <circle cx="186" cy="35" r="3.5" fill="#ef4444"/><circle cx="198" cy="35" r="3.5" fill="#f59e0b"/><circle cx="210" cy="35" r="3.5" fill="#2bb5a6"/>
+  <rect x="226" y="30" width="160" height="10" rx="5" fill="#fff"/>
+
+  <!-- filter chips -->
+  <rect x="182" y="54" width="52" height="16" rx="8" fill="#0d9488"/>
+  <rect x="240" y="54" width="46" height="16" rx="8" fill="#e6f6f4"/>
+  <rect x="292" y="54" width="46" height="16" rx="8" fill="#e6f6f4"/>
+  <rect x="344" y="54" width="42" height="16" rx="8" fill="#e6f6f4"/>
+  <rect x="192" y="60" width="32" height="4" rx="2" fill="#fff"/>
+
+  <!-- table header -->
+  <rect x="182" y="78" width="236" height="14" rx="4" fill="#f1f8f8"/>
+  <g fill="#94a3b8"><rect x="208" y="83" width="30" height="4" rx="2"/><rect x="288" y="83" width="30" height="4" rx="2"/><rect x="368" y="83" width="30" height="4" rx="2"/></g>
+
+  <!-- lead rows: avatar, name, email, tag -->
+  <g>
+    <circle cx="196" cy="108" r="8" fill="#2bb5a6"/>
+    <rect x="210" y="102" width="46" height="5" rx="2.5" fill="#0b2a4a" opacity=".7"/><rect x="210" y="111" width="64" height="4" rx="2" fill="#cbd5e1"/>
+    <rect x="362" y="102" width="46" height="14" rx="7" fill="#e6f6f4"/><circle cx="371" cy="109" r="3" fill="#0d9488"/><rect x="378" y="107" width="24" height="4" rx="2" fill="#0d9488"/>
+  </g>
+  <g>
+    <circle cx="196" cy="138" r="8" fill="#0d9488"/>
+    <rect x="210" y="132" width="46" height="5" rx="2.5" fill="#0b2a4a" opacity=".7"/><rect x="210" y="141" width="64" height="4" rx="2" fill="#cbd5e1"/>
+    <rect x="362" y="132" width="46" height="14" rx="7" fill="#fef3c7"/><circle cx="371" cy="139" r="3" fill="#f59e0b"/><rect x="378" y="137" width="24" height="4" rx="2" fill="#f59e0b"/>
+  </g>
+  <g>
+    <circle cx="196" cy="168" r="8" fill="#0b2a4a"/>
+    <rect x="210" y="162" width="46" height="5" rx="2.5" fill="#0b2a4a" opacity=".7"/><rect x="210" y="171" width="64" height="4" rx="2" fill="#cbd5e1"/>
+    <rect x="362" y="162" width="46" height="14" rx="7" fill="#e6f6f4"/><circle cx="371" cy="169" r="3" fill="#0d9488"/><rect x="378" y="167" width="24" height="4" rx="2" fill="#0d9488"/>
+  </g>
+  <g>
+    <circle cx="196" cy="198" r="8" fill="#8fd8cf"/>
+    <rect x="210" y="192" width="46" height="5" rx="2.5" fill="#0b2a4a" opacity=".7"/><rect x="210" y="201" width="64" height="4" rx="2" fill="#cbd5e1"/>
+    <rect x="362" y="192" width="46" height="14" rx="7" fill="#fee2e2"/><circle cx="371" cy="199" r="3" fill="#ef4444"/><rect x="378" y="197" width="24" height="4" rx="2" fill="#ef4444"/>
+  </g>
+  <g stroke="#e2e8f0" stroke-width="1"><path d="M182 124 H418"/><path d="M182 154 H418"/><path d="M182 184 H418"/></g>
+
+  <!-- verified lead + tags (right) -->
+  <g transform="translate(500,92)">
+    <rect x="-52" y="-22" width="104" height="44" rx="22" fill="#fff"/>
+    <circle cx="-28" cy="0" r="12" fill="#2bb5a6"/>
+    <path d="M-34 0 L-29 5 L-21 -4" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="-10" y="-8" width="40" height="5" rx="2.5" fill="#94a3b8"/>
+    <rect x="-10" y="2" width="26" height="4" rx="2" fill="#cbd5e1"/>
+  </g>
+  <g transform="translate(496,164)">
+    <rect x="-46" y="-30" width="92" height="22" rx="11" fill="#0d9488" stroke="#fff" stroke-width="2"/>
+    <rect x="-30" y="-22" width="44" height="5" rx="2.5" fill="#fff"/>
+    <rect x="-34" y="0" width="84" height="22" rx="11" fill="#fff"/>
+    <rect x="-18" y="8" width="42" height="5" rx="2.5" fill="#0b2a4a" opacity=".7"/>
+  </g>
+</svg>

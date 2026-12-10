@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Social media app illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d9488"/>
+      <stop offset="1" stop-color="#0b2a4a"/>
+    </linearGradient>
+    <linearGradient id="photo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bfeae4"/>
+      <stop offset="1" stop-color="#8fd8cf"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="240" fill="url(#bg)"/>
+  <circle cx="60" cy="200" r="100" fill="#fff" opacity=".06"/>
+  <circle cx="560" cy="30" r="90" fill="#fff" opacity=".06"/>
+
+  <!-- chat bubble (left) -->
+  <g>
+    <rect x="62" y="52" width="128" height="50" rx="18" fill="#fff"/>
+    <path d="M90 100 L84 120 L112 102Z" fill="#fff"/>
+    <circle cx="100" cy="77" r="6" fill="#2bb5a6"/>
+    <circle cx="126" cy="77" r="6" fill="#2bb5a6" opacity=".7"/>
+    <circle cx="152" cy="77" r="6" fill="#2bb5a6" opacity=".45"/>
+  </g>
+
+  <!-- reply bubble (left, lower) -->
+  <g>
+    <rect x="96" y="140" width="104" height="40" rx="16" fill="#2bb5a6"/>
+    <path d="M176 178 L184 196 L160 180Z" fill="#2bb5a6"/>
+    <rect x="112" y="154" width="72" height="5" rx="2.5" fill="#fff" opacity=".9"/>
+    <rect x="112" y="164" width="46" height="5" rx="2.5" fill="#fff" opacity=".6"/>
+  </g>
+
+  <!-- phone with feed -->
+  <rect x="236" y="14" width="128" height="212" rx="20" fill="#0b2a4a" stroke="#fff" stroke-width="3"/>
+  <rect x="244" y="26" width="112" height="188" rx="14" fill="#fff"/>
+  <!-- post header -->
+  <circle cx="261" cy="45" r="9" fill="#2bb5a6"/>
+  <rect x="275" y="39" width="52" height="5" rx="2.5" fill="#94a3b8"/>
+  <rect x="275" y="48" width="34" height="4" rx="2" fill="#cbd5e1"/>
+  <!-- photo -->
+  <rect x="252" y="64" width="96" height="62" rx="8" fill="url(#photo)"/>
+  <circle cx="276" cy="82" r="7" fill="#fff" opacity=".9"/>
+  <path d="M252 126 L290 92 L314 112 L330 100 L348 116 L348 126Z" fill="#0d9488" opacity=".75"/>
+  <!-- actions -->
+  <g transform="translate(262,142)"><path d="M0 7 C-15 -6 -8 -17 0 -10 C8 -17 15 -6 0 7Z" fill="#ef4444"/></g>
+  <rect x="280" y="136" width="14" height="11" rx="4" fill="#cbd5e1"/>
+  <rect x="302" y="136" width="14" height="11" rx="4" fill="#cbd5e1"/>
+  <!-- second post -->
+  <circle cx="261" cy="172" r="8" fill="#0d9488"/>
+  <rect x="275" y="167" width="48" height="5" rx="2.5" fill="#cbd5e1"/>
+  <rect x="252" y="188" width="96" height="5" rx="2.5" fill="#e2e8f0"/>
+  <rect x="252" y="198" width="64" height="5" rx="2.5" fill="#e2e8f0"/>
+
+  <!-- friends (right) -->
+  <g stroke="#fff" stroke-width="3">
+    <circle cx="430" cy="70" r="22" fill="#2bb5a6"/>
+    <circle cx="468" cy="70" r="22" fill="#bfeae4"/>
+    <circle cx="506" cy="70" r="22" fill="#fff"/>
+  </g>
+  <circle cx="430" cy="64" r="7" fill="#fff"/><path d="M416 84 C418 74 442 74 444 84Z" fill="#fff"/>
+  <circle cx="468" cy="64" r="7" fill="#0d9488"/><path d="M454 84 C456 74 480 74 482 84Z" fill="#0d9488"/>
+  <circle cx="506" cy="64" r="7" fill="#2bb5a6"/><path d="M492 84 C494 74 518 74 520 84Z" fill="#2bb5a6"/>
+
+  <!-- floating like + notification -->
+  <g transform="translate(440,150)">
+    <rect x="-34" y="-24" width="108" height="48" rx="24" fill="#fff"/>
+    <path d="M-6 8 C-26 -8 -16 -22 -6 -13 C4 -22 14 -8 -6 8Z" fill="#ef4444"/>
+    <rect x="22" y="-8" width="38" height="5" rx="2.5" fill="#94a3b8"/>
+    <rect x="22" y="2" width="24" height="4" rx="2" fill="#cbd5e1"/>
+  </g>
+</svg>
