@@ -199,7 +199,7 @@ function AllProjectsModal({ onClose, onSelect }) {
         <button className="modal-close flat" onClick={onClose} aria-label="Close"><X size={20} /></button>
         <div className="modal-body list-body">
           <h3>All Projects</h3>
-          <p className="summary">Key projects from my work at Maple Tech Space. Select one to see the full details.</p>
+          <p className="summary">Key projects from my work at Maple Tech Space Pvt. Ltd. Select one to see the full details.</p>
           <ul className="all-list">
             {projects.map((p) => {
               const Icon = p.icon
@@ -366,6 +366,11 @@ function Contact() {
         </div>
         <img className="plane" src="/backgrounds/contact-paper-plane.jpg" alt="" loading="lazy" />
       </div>
+      <ul className="contact-lines">
+        <li><b>Email:</b> <a href={`mailto:${profile.email}`}>{profile.email}</a></li>
+        <li><b>Phone:</b> <a href={`tel:${profile.phone}`}>{profile.phoneDisplay}</a></li>
+        <li><b>LinkedIn:</b> <a href={profile.linkedin} target="_blank" rel="noreferrer">{profile.linkedinDisplay}</a></li>
+      </ul>
     </section>
   )
 }

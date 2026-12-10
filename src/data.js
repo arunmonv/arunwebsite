@@ -12,6 +12,9 @@ export const profile = {
   email: 'arunmonv@gmail.com',
   linkedin: 'https://linkedin.com/in/arunmonv',
   github: 'https://github.com/arunmonv',
+  phone: '+917010922012',
+  phoneDisplay: '+91 70109 22012',
+  linkedinDisplay: 'linkedin.com/in/arunmonv',
   // WhatsApp: country code + number, digits only (no + or spaces)
   whatsapp: '917010922012',
   whatsappMessage: 'Hi Arun, I came across your portfolio and would like to connect.',
@@ -37,7 +40,7 @@ export const strengths = [
 ]
 
 export const about =
-  'I am a Project Manager and IT Project Manager with 5+ years in IT project delivery, coordinating product and technical teams of 30+ across web, mobile, backend and CRM platforms. As a Project & Product Manager I turn client requirements into workflows, plans and reliable releases using Agile and Scrum. Before moving into IT, I spent 6 years as an Assistant Professor in Computer Science and Engineering.'
+  'Project Manager with 5+ years in IT, leading teams of 30+ in Agile/Scrum across web, mobile, backend and CRM platforms. I delivered 1000+ real estate websites on a shared SaaS platform for Canada-based clients. Earlier, I spent 6 years as an Assistant Professor in Computer Science and Engineering.'
 
 // Role details taken from the resume (Project Manager version + Assistant Professor roles)
 export const experience = [
@@ -87,7 +90,7 @@ export const experience = [
   },
 ]
 
-// Project details come from the resume's Key Projects + Maple Tech Space role.
+// Project details come from the resume's Key Projects + Maple Tech Space Pvt. Ltd. role.
 // Client names are intentionally not mentioned.
 export const projects = [
   {
