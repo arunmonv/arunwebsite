@@ -2,5 +2,4 @@
 User-agent: *
 Allow: /
 
-# After you publish the site, add your sitemap line here, for example:
-# Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: https://arunmonv.vercel.app/sitemap.xml
