@@ -7,6 +7,7 @@ import {
   profile, nav, stats, strengths, about, experience, projects,
   achievements, education, certifications, testimonials, tools, languages, competencies,
 } from './data.js'
+import { track, analyticsEnabled } from './analytics.js'
 
 // Section heading with a teal icon badge, so every section looks the same
 const Heading = ({ icon: Icon, children }) => (
@@ -49,7 +50,7 @@ function Header() {
       <nav className="nav">
         {nav.map((n) => (<a key={n} href={`#${n.toLowerCase()}`}>{n}</a>))}
       </nav>
-      <a className="btn btn-dark btn-sm" href={profile.resume} target="_blank" rel="noopener noreferrer">
+      <a className="btn btn-dark btn-sm" href={profile.resume} target="_blank" rel="noopener noreferrer" onClick={() => track('resume_view')}>
         <FileText size={14} /> View Resume
       </a>
     </header>
@@ -243,7 +244,7 @@ function Projects() {
               </div>
               <h4>{p.title}</h4>
               <p>{p.text}</p>
-              <button className="link link-btn" onClick={() => setOpen(p)}>View Details <ArrowRight size={13} /></button>
+              <button className="link link-btn" onClick={() => { track('project_view', { project: p.title }); setOpen(p) }}>View Details <ArrowRight size={13} /></button>
             </article>
           )
         })}
@@ -251,7 +252,7 @@ function Projects() {
       {showAll && (
         <AllProjectsModal
           onClose={() => setShowAll(false)}
-          onSelect={(p) => { setShowAll(false); setOpen(p) }}
+          onSelect={(p) => { track('project_view', { project: p.title }); setShowAll(false); setOpen(p) }}
         />
       )}
       {open && <ProjectModal project={open} onClose={() => setOpen(null)} />}
@@ -359,9 +360,9 @@ function Contact() {
         <div className="contact-cta">
           <p>I’d love to hear from you! Reach out for collaboration, opportunities or just a quick hello.</p>
           <div className="actions">
-            <a className="btn btn-wa" href={whatsappLink} target="_blank" rel="noopener noreferrer"><WhatsAppIcon /> WhatsApp</a>
-            <a className="btn btn-dark" href={`mailto:${profile.email}`}><Mail size={16} /> Email Me</a>
-            <a className="btn btn-outline" href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn</a>
+            <a className="btn btn-wa" href={whatsappLink} target="_blank" rel="noopener noreferrer" onClick={() => track('whatsapp_click', { place: 'contact' })}><WhatsAppIcon /> WhatsApp</a>
+            <a className="btn btn-dark" href={`mailto:${profile.email}`} onClick={() => track('email_click', { place: 'contact' })}><Mail size={16} /> Email Me</a>
+            <a className="btn btn-outline" href={profile.linkedin} target="_blank" rel="noreferrer" onClick={() => track('linkedin_click', { place: 'contact' })}><Linkedin size={16} /> LinkedIn</a>
           </div>
         </div>
         <img className="plane" src="/backgrounds/contact-paper-plane.jpg" alt="" loading="lazy" />
@@ -383,15 +384,15 @@ function Footer() {
           <div><strong>{profile.name}</strong><small>Project Manager</small></div>
           <nav>{nav.map((n) => (<a key={n} href={`#${n.toLowerCase()}`}>{n}</a>))}</nav>
           <div className="social">
-            <a href={profile.linkedin} aria-label="LinkedIn" target="_blank" rel="noreferrer"><Linkedin size={18} /></a>
-            <a href={profile.github} aria-label="GitHub" target="_blank" rel="noreferrer"><Github size={18} /></a>
-            <a href={whatsappLink} aria-label="Chat on WhatsApp" target="_blank" rel="noopener noreferrer"><WhatsAppIcon size={18} /></a>
-            <a href={`mailto:${profile.email}`} aria-label="Email"><Mail size={18} /></a>
+            <a href={profile.linkedin} aria-label="LinkedIn" target="_blank" rel="noreferrer" onClick={() => track('linkedin_click', { place: 'footer' })}><Linkedin size={18} /></a>
+            <a href={profile.github} aria-label="GitHub" target="_blank" rel="noreferrer" onClick={() => track('github_click')}><Github size={18} /></a>
+            <a href={whatsappLink} aria-label="Chat on WhatsApp" target="_blank" rel="noopener noreferrer" onClick={() => track('whatsapp_click', { place: 'footer' })}><WhatsAppIcon size={18} /></a>
+            <a href={`mailto:${profile.email}`} aria-label="Email" onClick={() => track('email_click', { place: 'footer' })}><Mail size={18} /></a>
           </div>
         </div>
         <div className="container footer-bottom">
           <span>© {new Date().getFullYear()} {profile.name}. All rights reserved.</span>
-          <span>Designed with <span className="heart">♥</span> for great opportunities</span>
+          <span>{analyticsEnabled && <>This site uses Google Analytics to count visits. </>}Designed with <span className="heart">♥</span> for great opportunities</span>
         </div>
       </div>
     </footer>
